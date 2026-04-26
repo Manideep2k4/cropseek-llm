@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# Temporary uploads
+temp_uploads/
+
+# Logs
+*.log
+
+# Ignore only heavy deep learning weights
+models/*.pth
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+__pycache__/
+.venv/
+.env
+temp_uploads/
+models/*.pth
+.vscode/

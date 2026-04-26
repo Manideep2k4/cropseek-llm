@@ -1,0 +1,4 @@
+Disease model (.pth) is not included due to file size.
+Train it using the provided Colab notebook and place it in:
+
+models/model.pth
